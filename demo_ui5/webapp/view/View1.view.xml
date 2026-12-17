@@ -1,0 +1,33 @@
+<mvc:View controllerName="com.archlynk.demoui5.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc" 
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m" >
+   <Page id="page" title="{i18n>title}" showHeader="true" class ='sapUiContentPadding'>
+     <content>
+     <VBox class="sapUiSmallMargin">
+     <Label text = "Popup Message:" labelFor="btn" />
+    <Button id="btn" type="Accept" text="Click" press=".onpress" />
+    </VBox>
+    <VBox class="sapUiSmallMargin">
+    <Label text="Input Control:" labelFor="inp" />
+    <InputListItem id="inp"  label="FO Number" class="inputlist">
+     <Input placeholder="Freight Order Number" value ="" type= "Number"  />
+      </InputListItem>
+      </VBox>
+    <HBox justifyContent= "Start" alignItems="Center">
+    <Label text="Drop Down Control:" labelFor="drp" class="sapUiSmallMarginBegin sapUiSmallMarginEnd"/>
+    <ComboBox 
+          id="drp"
+        
+          items ="{ path: '/CountriesCollection' , sorter: { path: 'text'} }">
+          <core:Item key="{key}" text="{text}"></core:Item>
+</ComboBox>
+ <Label text="Radio Button Control:" labelFor="grp" class="sapUiSmallMarginBegin sapUiSmallMarginEnd" />
+     <RadioButtonGroup id="grp" >
+     <RadioButton text="Demo 1" />
+     <RadioButton text="Demo 2" />
+     </RadioButtonGroup>
+</HBox>
+    </content>
+    </Page>
+</mvc:View>
