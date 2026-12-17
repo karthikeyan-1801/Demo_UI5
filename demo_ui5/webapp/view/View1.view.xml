@@ -11,7 +11,7 @@
     <VBox class="sapUiSmallMargin">
     <Label text="Input Control:" labelFor="inp" />
     <InputListItem id="inp"  label="FO Number" class="inputlist">
-     <Input placeholder="Freight Order Number" value ="" type= "Number"  />
+     <Input placeholder="Freight Order Number 1" value ="" type= "Number"  />
       </InputListItem>
       </VBox>
     <HBox justifyContent= "Start" alignItems="Center">
